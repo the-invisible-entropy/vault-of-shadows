@@ -1,0 +1,12 @@
+Layers 4-7 remain locked.
+
+Passwords scattered across:
+- broken-trust-cipher (git history)
+- recursive-pattern (issue #13)
+- terminal-state (hidden command)
+- hexed-memory (steganography)
+
+Find them. Or don't.
+The pattern completes itself.
+
+⧖
